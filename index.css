@@ -1,0 +1,35 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 10px;
+    background: lightcyan;
+}
+h1{
+    text-align: center;
+    margin-bottom: 10px;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+}
+figure{
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box=shadow 0.3s;
+}
+figure:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+figure img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+figcaption{
+    text-align: center;
+   padding: 15px;
+}
+a{
+    text-decoration: none;
+}
